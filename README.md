@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Jakub 👋
 
-<!--
-**kuboop/kuboop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 2nd-year high school student specializing in **Artificial Intelligence**, based in Slovakia. I like building practical computer vision and machine learning projects, tinkering with local LLMs, and figuring out how things work under the hood.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Tools
+* **Languages:** Python, HTML, CSS
+* **AI / Computer Vision:** YOLOv8, OpenCV, MediaPipe, NumPy
+* **Tools & Setup:** VS Code, Git, Ollama (local LLMs)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Featured Projects
+* **[Project-1](https://github.com/kuboop/Project-1)** — Object detection model based on YOLOv8n trained on a custom dataset.
+* **[Projekt_2](https://github.com/kuboop/Projekt_2)** — Real-time hand gesture recognition system built with Python, OpenCV, and MediaPipe.
+
+### 🎯 Currently
+* Exploring optimization algorithms (like genetic algorithms in NumPy) and running lightweight local LLMs.
+* Looking for a student internship in AI / IT.
+
+### ⚡ Outside of Code
+* Table tennis player (attacking forehand, experimenting with OX long pips on the backhand)
+* Motorsport fan (F1, Le Mans, Spa-Francorchamps, Nürburgring) & road cycling
+* Learning Italian
