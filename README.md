@@ -16,6 +16,6 @@ I'm a 2nd-year high school student specializing in **Artificial Intelligence**, 
 * Looking for a student internship in AI / IT.
 
 ### ⚡ Outside of Code
-* Table tennis player (attacking forehand, experimenting with OX long pips on the backhand)
+* Table tennis player (attacking forehand, OX long pips on backhand)
 * Motorsport fan (F1, Le Mans, Spa-Francorchamps, Nürburgring) & road cycling
 * Learning Italian
